@@ -1,0 +1,18 @@
+:root{
+   --primary-color:#FEAF00;
+}
+
+
+
+.createBtn{
+ color: var(--primary-color);
+}
+
+.button{
+background-color: var(--primary-color);
+
+}
+.button:hover{
+background-color:#c68906 ;
+
+}
